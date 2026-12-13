@@ -4,112 +4,114 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Augusto Oliveira — AI Engineer, Production RAG Systems</title>
-<meta name="description" content="AI engineer who built and operated a production Retrieval-Augmented Generation system for Brazil's Ministry of Communications. Evaluation harnesses, distributed tracing, fail-closed guardrails, latency profiling. Open to full-time remote roles.">
+<meta name="description" content="AI engineer who built and operated a production Retrieval-Augmented Generation system for Brazil's Ministry of Communications. Now an AI Engineering Intern at MyTegami, a Japan-based AI startup.">
 <meta name="author" content="Augusto Oliveira">
 <link rel="canonical" href="https://augusto240.github.io/Personal-Site/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Augusto Oliveira — AI Engineer, Production RAG Systems">
-<meta property="og:description" content="Built and operated a production RAG system for Brazil's Ministry of Communications: evaluation harnesses, distributed tracing, fail-closed guardrails, latency profiling. Open to full-time remote.">
+<meta property="og:description" content="AI engineer who built and operated a production Retrieval-Augmented Generation system for Brazil's Ministry of Communications. Now an AI Engineering Intern at MyTegami, a Japan-based AI startup.">
 <meta property="og:url" content="https://augusto240.github.io/Personal-Site/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#F5F9FC">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3EEE4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1A18" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='2' width='22' height='28' rx='3' fill='%23F3EEE4' stroke='%23B33A2B' stroke-width='3' transform='rotate(-4 16 16)'/%3E%3Crect x='12' y='9' width='8' height='14' fill='%23B33A2B' transform='rotate(-4 16 16)'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/shippori-latin-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Shippori Mincho";src:url(fonts/shippori-latin-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Shippori Mincho";src:url(fonts/shippori-latin-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Shippori Kana";src:url(fonts/shippori-kana-600.woff2) format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:"Source Serif 4";src:url(fonts/sourceserif-latin-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/sourceserif-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/sourceserif-latin-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/plexmono-latin-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/plexmono-latin-500.woff2) format("woff2");font-weight:500;font-display:swap}
 :root{
-  --paper:#F5F9FC; --tint:#E3EEF6; --ink:#0D1A24; --muted:#48606F;
-  --hairline:#C6D9E5; --accent:#14618F; --signal:#2E9BD6;
-  --serif:"Source Serif 4",Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --paper:#F3EEE4; --tint:#E9E1D3; --ink:#1E1C1A; --muted:#6B6358; --hairline:#D9D0C1; --shu:#B33A2B;
+  --display:"Shippori Mincho",Georgia,serif;
+  --serif:"Source Serif 4",Charter,"Iowan Old Style",Georgia,serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#1B1A18; --tint:#25231F; --ink:#ECE6DA; --muted:#A39B8E; --hairline:#3A3631; --shu:#D9573F}
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{
-  margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
-  font-size:1.0625rem;line-height:1.62;font-weight:400;text-wrap:pretty;
-  -webkit-font-smoothing:antialiased;
-}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.62;text-wrap:pretty;-webkit-font-smoothing:antialiased}
 .page{max-width:53rem;margin:0 auto;padding:2.75rem 1.25rem 4rem}
-a{color:var(--accent);text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:.06em}
-a:hover{color:var(--ink);text-decoration-thickness:.11em}
-a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
-h1,h2,h3{font-weight:600;line-height:1.2;letter-spacing:-.012em;margin:0}
-h1{font-size:2.45rem}
-h2{font-size:1.55rem;margin:0 0 .75rem}
-h3{font-size:1.075rem;letter-spacing:0}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:.16em;text-decoration-thickness:.08em}
+a:hover{color:var(--shu);text-decoration-color:var(--shu)}
+a:focus-visible{outline:2px solid var(--shu);outline-offset:2px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.2;letter-spacing:-.005em;margin:0}
+h1{font-size:2.6rem}
+h2{font-size:1.6rem;margin:0 0 .85rem}
+h3{font-size:1.15rem}
 p{margin:0 0 1rem;max-width:38em}
 ul{margin:0 0 1rem;padding:0 0 0 1.1rem;max-width:38em}
 li{margin:0 0 .4rem}
+li::marker{color:var(--shu)}
 .mono{font-family:var(--mono);font-size:.8125rem;line-height:1.55;letter-spacing:-.01em}
-.label{font-family:var(--mono);font-size:.6875rem;line-height:1.4;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 .5rem}
-.muted{color:var(--muted)}
-
-/* Header */
-header{padding-bottom:2.25rem}
-.stripe{width:4.5rem;height:4px;background:var(--signal);margin:.9rem 0 1.1rem}
+.label{font-family:var(--mono);font-size:.6875rem;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--shu);margin:0 0 .5rem}
+header{position:relative;padding-bottom:2.25rem}
+.hanko{position:absolute;top:.1rem;right:0;writing-mode:vertical-rl;font-family:"Shippori Kana",var(--display);font-weight:600;font-size:1.3rem;line-height:1;letter-spacing:.14em;color:var(--shu);border:2px solid var(--shu);border-radius:4px;padding:.75rem .5rem;transform:rotate(-2deg);user-select:none}
+@media (prefers-reduced-motion:no-preference){
+  .hanko{animation:stamp .55s cubic-bezier(.2,.8,.2,1) .25s both}
+  @keyframes stamp{from{opacity:0;transform:rotate(-2deg) scale(1.3)}to{opacity:1;transform:rotate(-2deg) scale(1)}}
+  html{scroll-behavior:smooth}
+}
+.stripe{width:4.5rem;height:4px;background:var(--shu);margin:1rem 0 1.2rem}
 .lede{font-size:1.2rem;line-height:1.5;max-width:34em;margin:0 0 1.4rem}
-.avail{font-family:var(--mono);font-size:.8125rem;line-height:1.7;color:var(--muted);margin:0 0 1.25rem;max-width:42em}
-.avail strong{color:var(--ink);font-weight:500}
+.avail{font-family:var(--mono);font-size:.8125rem;line-height:1.7;color:var(--muted);margin:0 0 1.25rem}
 .links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;list-style:none;margin:0 0 1.5rem;padding:0;font-family:var(--mono);font-size:.875rem}
 .stackline{font-family:var(--mono);font-size:.78125rem;line-height:1.75;color:var(--muted);max-width:44em;margin:0;padding-top:1.1rem;border-top:1px solid var(--hairline)}
-
-/* Sections: technical-paper two column with margin annotations */
 section{padding:2.5rem 0;border-top:1px solid var(--hairline)}
 .cols{display:grid;grid-template-columns:1fr;gap:.25rem 2.5rem}
 @media (min-width:56rem){
   .page{padding:4rem 2rem 5rem}
   .cols{grid-template-columns:9.5rem minmax(0,1fr)}
-  h1{font-size:3.1rem}
-  h2{font-size:1.8rem}
+  h1{font-size:3.3rem}
+  h2{font-size:1.85rem}
+}
+@media (max-width:36rem){
+  .hanko{position:static;display:inline-block;margin:0 0 1.25rem;font-size:1.1rem}
+  h1{font-size:2.3rem}
 }
 .margin-note{font-family:var(--mono);font-size:.75rem;line-height:1.55;color:var(--muted)}
 .margin-note p{margin:0 0 .55rem;max-width:none}
-
-/* SmartFAQ sub-blocks */
-.finding{padding:1.6rem 0 0;max-width:41em}
-.finding + .finding{border-top:1px solid var(--hairline);margin-top:1.6rem}
-.finding h3{margin:0 0 .5rem}
-.finding p{margin:0 0 .65rem}
-.finding p:last-child{margin-bottom:0}
-
-.note{font-size:.9375rem;color:var(--muted);max-width:40em;margin:2rem 0 0}
-
-/* Experience + lists */
+.note{font-size:.9375rem;color:var(--muted);max-width:40em;margin:1.25rem 0 0}
 .entry{max-width:41em}
 .entry + .entry{margin-top:2rem;padding-top:2rem;border-top:1px solid var(--hairline)}
-.entry h3{margin:0}
-.entry .meta{font-family:var(--mono);font-size:.78125rem;color:var(--muted);margin:.25rem 0 .8rem}
+.entry .meta{font-family:var(--mono);font-size:.78125rem;color:var(--muted);margin:.3rem 0 .8rem}
 .shipped{list-style:none;padding:0;margin:0;max-width:41em}
 .shipped li{padding:.85rem 0;border-bottom:1px solid var(--hairline);margin:0}
 .shipped li:first-child{padding-top:0}
 .shipped li:last-child{border-bottom:0}
 .shipped b{font-weight:600}
 .facts{margin:0;max-width:41em}
-.facts dt{font-family:var(--mono);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 .3rem}
+.facts dt{font-family:var(--mono);font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--shu);margin:0 0 .3rem}
 .facts dd{margin:0 0 1.25rem}
 .facts dd:last-child{margin-bottom:0}
-
-/* Contact */
-#contact .tint{background:var(--tint);padding:1.5rem 1.35rem;border-radius:2px;max-width:41em}
+#contact .tint{background:var(--tint);padding:1.5rem 1.35rem;border-radius:2px;max-width:41em;border-left:3px solid var(--shu)}
 #contact .big{font-size:1.35rem;margin:0 0 .9rem}
 footer{padding-top:2.25rem;border-top:1px solid var(--hairline);margin-top:2.5rem;font-family:var(--mono);font-size:.75rem;line-height:1.7;color:var(--muted)}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
 <div class="page">
 
 <header>
+  <span class="hanko" role="img" aria-label="Augusto, written in katakana">アウグスト</span>
   <h1>Augusto Oliveira</h1>
   <div class="stripe" aria-hidden="true"></div>
-  <p class="lede">AI engineer. I build and operate production Retrieval-Augmented Generation systems, and I own the half of RAG most projects skip: evaluation, tracing, guardrails and latency.</p>
-  <p class="avail">Natal, Brazil (UTC&minus;3) &middot; <strong>Open to full-time remote</strong> (contract / EOR) &middot; 4+ hours overlap with US Eastern</p>
+  <p class="lede">AI engineer. I build and operate production RAG systems, and I own the half of RAG most projects skip: evaluation, tracing, guardrails and latency. Currently an AI Engineering Intern at MyTegami, a Japan-based AI startup.</p>
+  <p class="avail">Natal, Brazil (UTC&minus;3) &middot; Working async with Japan (UTC+9)</p>
   <ul class="links">
-    <li><a href="mailto:jose.aug18@outlook.com">jose.aug18@outlook.com</a></li>
+    <li><a href="mailto:gutonetodev@proton.me">gutonetodev@proton.me</a></li>
     <li><a href="https://www.linkedin.com/in/augusto-oliveira-4a8068235">LinkedIn</a></li>
-    <li><a href="Augusto Oliveira CV.pdf">Download CV (PDF)</a></li>
+    <li><a href="https://github.com/Augusto240">GitHub</a></li>
+    <li><a href="https://orcid.org/0009-0003-7020-6469">ORCID</a></li>
+    <li><a href="Augusto_Oliveira_CV.pdf">Download CV (PDF)</a></li>
   </ul>
   <p class="stackline">Python &middot; LangChain &middot; Milvus &middot; Flask &middot; Celery &middot; Redis &middot; PostgreSQL &middot; Ollama &middot; Docker &middot; Angular &middot; TypeScript &middot; Node.js</p>
 </header>
@@ -124,7 +126,6 @@ footer{padding-top:2.25rem;border-top:1px solid var(--hairline);margin-top:2.5re
       <h2 id="focus-h">What I work on</h2>
       <p>Most RAG projects stop once the demo answers a question. My work is what comes after: making a retrieval system measurable, observable and safe enough to keep running in front of real users.</p>
       <p>In practice that means evaluation harnesses that turn &ldquo;does it answer well&rdquo; into metrics you can regress against, distributed tracing so a slow or wrong answer can be attributed to a stage, guardrails that fail closed rather than inventing text, latency profiling to decide what is worth optimising, and drift detection between the database of record and the vector index.</p>
-      <p class="stackline" style="border-top:1px solid var(--hairline);margin-top:1.4rem">Python &middot; LangChain &middot; Milvus &middot; BGE-M3 &middot; Ollama &middot; Flask &middot; Celery &middot; Redis &middot; PostgreSQL &middot; Docker &middot; GitLab CI/CD</p>
     </div>
   </div>
 </section>
@@ -135,19 +136,24 @@ footer{padding-top:2.25rem;border-top:1px solid var(--hairline);margin-top:2.5re
     <div>
       <h2 id="experience-h">Experience</h2>
       <div class="entry">
+        <h3>AI Engineering Intern &mdash; MyTegami</h3>
+        <p class="meta">Nov 2026 &ndash; Present &middot; Japan (Remote)</p>
+        <p>Remote internship with a Japan-based AI startup. Hands-on work with LLM pipelines and multiple model providers, running asynchronously across a 12-hour time difference, in English. Details are confidential.</p>
+      </div>
+      <div class="entry">
         <h3>AI Engineer &mdash; CCSL, Federal Institute of Rio Grande do Norte (IFRN)</h3>
         <p class="meta">Jan 2025 &ndash; Aug 2026 &middot; Natal, Brazil</p>
         <p>Public-sector R&amp;D centre. Primary engineer on SmartFAQ, a citizen-facing AI assistant for Brazil&rsquo;s Ministry of Communications, in production and used by the public.</p>
         <ul>
           <li>Designed and shipped the production RAG pipeline: LangChain and Milvus for retrieval, BGE-M3 embeddings, Llama 3.3 70B served through Ollama, behind Flask services with Celery and Redis queuing and PostgreSQL as the system of record.</li>
-          <li>Built the retrieval evaluation harness &mdash; context precision and recall over a fixed question set, plus an LLM-as-a-judge with calibration tests measuring the judge&rsquo;s own effect on the scores.</li>
+          <li>Built the retrieval evaluation harness: context precision and recall over a fixed question set, plus an LLM-as-a-judge with calibration tests measuring the judge&rsquo;s own effect on the scores.</li>
           <li>Instrumented end-to-end observability across the services in the request path: a propagated request ID, structured trace events with per-phase latency, and a provenance field distinguishing true retrieval from fallbacks and errors.</li>
           <li>Enforced a fail-closed retrieval guarantee, covered by automated conformance tests, so the service declines to answer rather than producing text with no retrieved source behind it.</li>
           <li>Profiled the pipeline end to end and prioritised the optimisation backlog by measured impact rather than intuition.</li>
-          <li>Shipped the governance layer &mdash; role-based access, soft delete, deduplication hashing, index integrity under concurrent rebuilds &mdash; and the ingestion layer: Selenium crawlers over JavaScript-rendered government portals feeding an ETL into the structured knowledge base.</li>
+          <li>Shipped the governance layer (role-based access, soft delete, deduplication hashing, index integrity under concurrent rebuilds) and the ingestion layer: Selenium crawlers over JavaScript-rendered government portals feeding an ETL into the structured knowledge base.</li>
         </ul>
         <p>Authored twelve technical reports on the system&rsquo;s architecture, audits and performance, and co-writing a research paper on the platform.</p>
-        <p class="note" style="margin-top:1.25rem">The system and its source are client-owned and private, so this describes the engineering I was responsible for rather than the implementation.</p>
+        <p class="note">The system and its source are client-owned and private, so this describes the engineering I was responsible for rather than the implementation.</p>
       </div>
       <div class="entry">
         <h3>Full-Stack Developer &mdash; NOCS Lab, IFRN</h3>
@@ -204,12 +210,12 @@ footer{padding-top:2.25rem;border-top:1px solid var(--hairline);margin-top:2.5re
     <div>
       <h2 id="contact-h">Contact</h2>
       <div class="tint">
-        <p class="big"><a href="mailto:jose.aug18@outlook.com">jose.aug18@outlook.com</a></p>
-        <p class="mono" style="margin:0 0 .75rem"><a href="https://www.linkedin.com/in/augusto-oliveira-4a8068235">LinkedIn</a> &middot; <a href="Augusto Oliveira CV.pdf">Download CV (PDF)</a></p>
-        <p class="mono muted" style="margin:0">Natal, Brazil (UTC&minus;3) &middot; open to full-time remote (contract / EOR) &middot; 4+ hours overlap with US Eastern</p>
+        <p class="big"><a href="mailto:gutonetodev@proton.me">gutonetodev@proton.me</a></p>
+        <p class="mono" style="margin:0 0 .75rem"><a href="https://www.linkedin.com/in/augusto-oliveira-4a8068235">LinkedIn</a> &middot; <a href="https://github.com/Augusto240">GitHub</a> &middot; <a href="Augusto_Oliveira_CV.pdf">Download CV (PDF)</a></p>
+        <p class="mono" style="margin:0;color:var(--muted)">Natal, Brazil (UTC&minus;3) &middot; Working async with Japan (UTC+9)</p>
       </div>
       <footer>
-        <p style="margin:0">Augusto Oliveira &mdash; Natal, Brazil. Set in Source Serif 4 and IBM Plex Mono. Static, no tracking.</p>
+        <p style="margin:0">Augusto Oliveira &mdash; Natal, Brazil. Set in Shippori Mincho, Source Serif 4 and IBM Plex Mono. Static, no tracking.</p>
         <p style="margin:.4rem 0 0">Away from the terminal: jiu-jitsu, and a long-running tabletop RPG campaign I have not managed to end.</p>
       </footer>
     </div>
